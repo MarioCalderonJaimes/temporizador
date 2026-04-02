@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #111827);
+  color: white;
+}
+
+.timer-container {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.timer {
+  width: min(90vw, 800px);
+  min-height: 520px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 28px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  padding: 40px 32px;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+}
+
+.timer-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #cbd5e1;
+  letter-spacing: 1px;
+}
+
+.timer h1 {
+  font-size: 8rem;
+  font-weight: 800;
+  letter-spacing: 4px;
+  line-height: 1;
+}
+
+.phase-text {
+  font-size: 3.2rem;
+  font-weight: bold;
+}
+
+.phase-work {
+  color: #22c55e;
+}
+
+.phase-rest {
+  color: #facc15;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.input-group label {
+  font-size: 1.2rem;
+  color: #e2e8f0;
+  font-weight: bold;
+}
+
+.input-group input {
+  width: 180px;
+  padding: 16px;
+  border-radius: 16px;
+  border: none;
+  outline: none;
+  font-size: 1.4rem;
+  text-align: center;
+  background: #f8fafc;
+  color: #0f172a;
+  font-weight: bold;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.buttons button {
+  border: none;
+  border-radius: 16px;
+  padding: 16px 24px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  min-width: 130px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.buttons button:hover {
+  transform: translateY(-3px);
+  opacity: 0.95;
+}
+
+.start-btn {
+  background: #22c55e;
+  color: white;
+}
+
+.pause-btn {
+  background: #f59e0b;
+  color: white;
+}
+
+.reset-btn {
+  background: #ef4444;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .timer {
+    width: 95vw;
+    min-height: 420px;
+    padding: 28px 20px;
+  }
+
+  .timer h1 {
+    font-size: 5rem;
+  }
+
+  .phase-text {
+    font-size: 1.8rem;
+  }
+
+  .buttons button {
+    width: 100%;
+    max-width: 220px;
+  }
+}
